@@ -1,3 +1,5 @@
+# SBCs
+
 <table>
 <thead>
   <tr>
@@ -7,22 +9,6 @@
     <th colspan="2">serial</th>
     <th colspan="3">boot </th>
     <th colspan="2"> RTC</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
   </tr>
   <tr>
     <td></td>
@@ -38,6 +24,9 @@
     <td></td>
     <td>backup</td>
   </tr>
+</thead>
+<tbody>
+
   <tr>
     <td>Odroid</td>
     <td>Xu4</td>
@@ -135,7 +124,38 @@
     <td></td>
     <td></td>
   </tr>
+  
+</tbody>
+</table>
+
+# CM Carriers
+<table>
+<thead>
   <tr>
+    <th>brand</th>
+    <th></th>
+    <th colspan="3">power</th>
+    <th colspan="2">serial</th>
+    <th colspan="3">boot </th>
+    <th colspan="2"> RTC</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td>V</td>
+    <td>A</td>
+    <td>conn</td>
+    <td>settings</td>
+    <td>conn</td>
+    <td>start</td>
+    <td>restart</td>
+    <td>special</td>
+    <td></td>
+    <td>backup</td>
+  </tr>
+</thead>
+<tbody>
+<tr>
     <td rowspan="2">Bigtree tech</td>
     <td rowspan="2">Pi4b Adapter</td>
     <td></td>
@@ -160,6 +180,5 @@
     <td></td>
     <td></td>
     <td></td>
-  </tr>
-</tbody>
+  </tr></tbody>
 </table>

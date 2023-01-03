@@ -32,7 +32,9 @@ Git: https://gitlab.nic.cz/turris
 
 Forum: https://forum.turris.cz/
 ### Mox
-https://www.turris.com/en/mox/overview/
+about: https://www.turris.com/en/mox/overview/
+
+GPIO pinout: https://docs.turris.cz/hw/mox/hw/#gpio-pin-header
 
 _**1.8v signalling**_
 

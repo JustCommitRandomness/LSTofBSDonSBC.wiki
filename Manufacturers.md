@@ -26,5 +26,16 @@ Serial: Speed: 115200; 8N1; Xon/Xoff
 ## StarFive
 
 ## Turris
+Website: https://www.turris.com/
+
+Git: https://gitlab.nic.cz/turris
+
+Forum: https://forum.turris.cz/
+### Mox
+https://www.turris.com/en/mox/overview/
+
+_**1.8v signalling**_
+
+U-Boot on SPI
 
 ## Waveshare

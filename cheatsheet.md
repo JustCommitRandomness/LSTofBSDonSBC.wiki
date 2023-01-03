@@ -73,7 +73,7 @@
     <td>Turris<br></td><td>Mox A</td>
     <td>12</td><td>2.5</td><td>2.1x5.5 jack</td>
     <td></td><td></td>
-    <td></td><td></td><td></td>
+    <td></td><td></td><td>tiny button next to power jack<BR>JTAG pins</td>
     <td>Y</td><td>Soldered CR2032</td>
   </tr>
   

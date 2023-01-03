@@ -34,9 +34,12 @@ So I've got a few Single Board Computers, some of which I've got working:
 |||||||eIDE
 |||||||SD card
 ||SB Components|Stacky Pi|ARM64|?|?|SD card|
-|lil'hive|Turris|Mox A|ARM64|?|?|SD Card|GPIO noise
+|lil'hive|Turris|Mox A|ARM64|Marvell Armada 3720|1GHz||GPIO noise
+|||||||%micro;SD Card|
 |||||||USB|
-|bighive|Turris|Mox A|ARM64|?|?|SD card|
+|bighive|Turris|Mox A|ARM64|Marvell Armada 3720|8MB SPI|SD card|
+|||||||%micro;SD Card|
+|||||||USB|
 |fw|?||||||||2 ethernet ports
 |?|Odroid|XU4 Rev 02|?|?|?|eMMC header|none|n/a| NB: 5v input jack
 

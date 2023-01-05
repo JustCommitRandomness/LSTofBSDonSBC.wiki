@@ -11,19 +11,11 @@
     <th colspan="2"> RTC</th>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
-    <td>V</td>
-    <td>A</td>
-    <td>conn</td>
-    <td>SigV</td>
-    <td>settings</td>
-    <td>conn</td>
-    <td>start</td>
-    <td>restart</td>
-    <td>special</td>
-    <td></td>
-    <td>backup</td>
+    <td></td><td></td>
+    <td>V</td><td>A</td><td>conn</td><td>SigV</td>
+    <td>settings</td><td>conn</td>
+    <td>start</td><td>restart</td><td>special</td>
+    <td></td><td>backup</td>
   </tr>
 </thead>
 <tbody>
@@ -36,18 +28,25 @@
   </tr>
   <tr>
     <td>Odroid</td><td>Xu4</td>
-    <td>5</td><td>4</td><td>2.1x5.5 jack</td>
-    <td>115200; 8N1; Xon</td><td>4 pin uart<br>(near usb)<br></td><td></td>
+    <td>5</td><td>4</td><td>2.1x5.5 jack</td><td></td>
+    <td>115200; 8N1; Xon</td><td>4 pin uart<br>(near usb)<br></td>
     <td>auto / power button<br></td><td>power button<br>(near USB)<br><br></td><td>sd / eMMC switch<br>(near HDMI)<br></td>
     <td></td><td></td>
   </td>
   </tr>
   <tr>
-    <td>Pine64</td><td>Rock64 V3.0</td>
+    <td rowspan=2>Pine64</td><td>Rock64 V3.0</td>
     <td>5</td><td>3</td><td>jack</td>
     <td></td><td></td>
     <td></td><td></td><td></td><td></td>
     <td></td><td></td>
+  </tr>
+  <tr>
+    <td>Quartz64 356 V2.0</td>
+    <td>5</td><td>3</td><td>1.35x2.5 jack</td><td>3.3</td>
+    <td>1500000; 8n1; Xon</td><td>GPIO 6G/8T/10R</td>
+    <td></td><td></td><td></td>
+    <td>Y</td><td>Molex PicoBlade</td>
   </tr>
   <tr>
     <td rowspan="2">Radxa<br></td><td>Rock PI 4 plus V172(a)<br><br></td>
@@ -72,7 +71,7 @@
   </tr>
   <tr>
     <td>Turris<br></td><td>Mox A</td>
-    <td>12</td><td>2.5</td><td>2.1x5.5 jack</td><td>1.8</td>
+    <td>12</td><td>3.5</td><td>2.1x5.5 jack</td><td>1.8</td>
     <td></td><td>GPIO 13T/14R/15-16G</td>
     <td></td><td></td><td>tiny button next to power jack<BR>JTAG pins</td>
     <td>Y</td><td>Soldered CR2032</td>

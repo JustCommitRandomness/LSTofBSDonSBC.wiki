@@ -30,17 +30,18 @@ So I've got a few Single Board Computers, some of which I've got working:
 |?|Radxa|Rock64_V30|ARM64|?|2 GB|eMMc Header|none
 |^||||||SD Card|||
 |||||||USB|
-|Pine?|Quartz64-356-V2.0||||eMMC header|none||
+|?|Pine64|Quartz64-356-V2.0|?|?|?|eMMC header|none||
 |||||||eIDE
 |||||||SD card
-||SB Components|Stacky Pi|ARM64|?|?|SD card|
-|lil'hive|Turris|Mox A|ARM64|Marvell Armada 3720|1GHz||GPIO noise
-|||||||%micro;SD Card|
+|?|SB Components|Stacky Pi|ARM64|?|?|SD card|
+|lil'hive|Turris|Mox A|ARM64|Marvell Armada 3720|1GHz|8Mb SPI||pwr||
+|||||||SD Card|
 |||||||USB|
-|bighive|Turris|Mox A|ARM64|Marvell Armada 3720|8MB SPI|SD card|
-|||||||%micro;SD Card|
+|bighive|Turris|Mox A|ARM64|Marvell Armada 3720|?|8MB SPI|
+|||||||SD Card|
 |||||||USB|
-|fw|?||||||||2 ethernet ports
+|fw|Radxa|Rock Pi E v1.21|ARM54|RK3328|?|eMMC header|||2 ethernet ports|
+|||||||SD Card|
 |?|Odroid|XU4 Rev 02|?|?|?|eMMC header|none|n/a| NB: 5v input jack
 
 ### Compute Modules
@@ -48,6 +49,7 @@ So I've got a few Single Board Computers, some of which I've got working:
 |----:|:---|---:|:--------|---|-------|---------------------------
 |Radxa|Rock3 Compute Module D4E32 V131A|ARM64|RK3566|||3 100 pin connectors
 |Pine64|SoQuartz-V1.1|ARM64|Rk3566|4G?|eMMC header, SPI pads?
+|Big Tree Tech|cb1 V2.2|?|Allwinner H616|?|?|?|
 ### CM carriers
 |Brand|Name|SD card|NVME|SATA|HDMI|USB|Ethernet|PCIe|GPIO|Power|Notes
 |----:|:---|-------|----|----|----|---|--------|----|----|-----|---------------------------
@@ -55,3 +57,4 @@ So I've got a few Single Board Computers, some of which I've got working:
 |Radxa|Rock3 CM IO Board|1|-|2|1|1x 3.0, 2x 2.0, 2x 5 pin header, micro OTG|1|x1 open|40 coloured|12v jack or 4 pin 12v+5v|possibly room for an x4 connector
 |Kubesail|PiBox Carrier|1|-|2x 22pin|1|2x 2.0 + 9pin header|1|*|40 unsoldered|USB C| * weird reverse PCIex4 connection from CM to SATA riser
 |Raspberry|Pi CM4 IO Board|1|-|2|2|1x 30, 2x 2.0, 2x 5pin header, micro OTG
+|Big Tree Tech|PI4B <adpter Version 1.0|1|-|-|-|4x 20|1|-|40 labelled on reverse|USB C, 2 pin power5V header

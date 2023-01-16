@@ -27,8 +27,8 @@ So I've got a few Single Board Computers, some of which I've got working:
 ||^|||||SD card|
 ||^|||||NVME|
 ||^|||||USB|
-|?|Pine64|Rock64_V30|ARM64|?|2 GB|eMMc Header|none
-|^||||||SD Card|||
+|?|Pine64|Rock64_V30|ARM64|RK3328 1.5GHz 4x Cortex A53 Mali 450 MP2 GPU|2 GB LPDDR3|* eMMc Header|none
+|^||||||* SD Card|||
 |||||||USB|
 |?|Pine64|Quartz64-356-V2.0|?|?|?|eMMC header|none||
 |||||||eIDE

@@ -27,7 +27,7 @@ So I've got a few Single Board Computers, some of which I've got working:
 ||^|||||SD card|
 ||^|||||NVME|
 ||^|||||USB|
-|?|Radxa|Rock64_V30|ARM64|?|2 GB|eMMc Header|none
+|?|Pine64|Rock64_V30|ARM64|?|2 GB|eMMc Header|none
 |^||||||SD Card|||
 |||||||USB|
 |?|Pine64|Quartz64-356-V2.0|?|?|?|eMMC header|none||
